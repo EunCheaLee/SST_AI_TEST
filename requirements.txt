@@ -1,0 +1,50 @@
+fastapi
+uvicorn[standard]==0.30.0
+python-dotenv
+pydantic~=2.11.7
+starlette~=0.37.2
+
+# Database
+SQLAlchemy
+psycopg
+pgvector
+
+# HTTP & Utilities
+httpx==0.27.0
+itsdangerous
+requests==2.32.5
+tqdm==4.67.1
+
+# NumPy (install first - dependency for other packages)
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.2
+scipy==1.10.1
+
+# PyTorch
+# torch==2.6.0
+# torchvision==0.21.0
+# torchaudio==2.6.0
+
+# Core NLP Libraries
+transformers==4.57.1
+peft==0.17.1
+# ▲ T5 model training environment
+sentence-transformers==2.7.0
+huggingface-hub>=0.34.0,<1.0
+accelerate==1.2.1
+datasets==3.2.0
+sentencepiece==0.2.0
+
+# Korean NLP / Others
+kiwipiepy
+hgtk==0.2.1
+
+# Deployment
+gunicorn==20.1.0
+
+# Installation Order
+# 0. python install --upgrade pip
+# $env:PYTHONUTF8=1
+# 1. pip install -r requirements.txt
+

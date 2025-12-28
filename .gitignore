@@ -1,0 +1,4 @@
+__pycache__/
+Test/data/labeled_fairytale.json
+Test/data/vocabulary_with_age.csv
+Game/data
